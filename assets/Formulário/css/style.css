@@ -1,0 +1,54 @@
+/*Reset básico do CSS*/
+
+body {
+
+    height: 100%;
+    background-image: url('https://i.pinimg.com/1200x/ea/e2/4d/eae24dfe00cd63eebfd36c54244dc9c7.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    background-color: #e9d2cc;
+    margin: 50px;
+    padding: 20px;
+}
+
+.Formulário {
+    /*text-align: center;*/
+    color: rgb(86, 3, 3);
+    margin-top: 20px;
+    padding: 30px;
+    background-color: rgba(240, 248, 255, 0.736);
+    border-radius: 20px;
+    border: 70%;
+
+    display: center;
+    flex-direction: column;
+
+}
+
+label {
+    color: rgb(86, 3, 3);
+}
+
+input {
+    width: 100%;
+
+}
+
+.Opções {
+    margin-top: 10px;
+    display: block;
+    flex-direction:unset
+ 
+
+}
+.Opções label {
+    display: block;
+    margin-top: 5px;
+    font-weight: normal;
+    color: aquamarine
+}
+.Botão {
+    display:block
+}
